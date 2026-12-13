@@ -29,8 +29,7 @@ export const ja: Dictionary = {
     legal: "法的情報",
     cookies: "Cookieポリシー",
     copyright:
-      "©2026 Idolrun Entertainment, Inc. 本ページに記載されている商標は、それぞれの所有者に帰属します",
-    paymentPartners: "決済パートナー",
+      "©2026 Idolrun Entertainment, Inc.\n本ページに記載されている商標は、それぞれの所有者に帰属します",
   },
   home: {
     ourGames: "ゲーム",

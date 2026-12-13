@@ -16,9 +16,9 @@ export const homeHeroAssets = {
 
 export const homePanelAssets = {
   blogBackground: {
-    src: "/images/blog-background.webp",
+    src: "/images/black-bg-image.webp",
     alt: "",
-    width: 1866,
-    height: 1820,
+    width: 4760,
+    height: 2952,
   },
 } as const satisfies Record<string, HomeImageAsset>

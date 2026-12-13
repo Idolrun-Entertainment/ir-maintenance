@@ -5,6 +5,8 @@ export type LegalSlug = "privacy" | "terms" | "legal" | "cookies" | "about" | "s
 
 export type LegalDoc = {
   title: string
+  /** Page <title>/OG title when the heading isn't a good one. */
+  metaTitle?: string
   description: string
   intro: string
   /** Hide "Last updated" (About, Support). */
@@ -169,7 +171,7 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
       {
         heading: "Trademarks",
         paragraphs: [
-          "“Battle Kards”, “Idolrun” and the related logos are trademarks of Idolrun Entertainment, Inc. All other names, logos and brands, including the payment and social media brands shown in the footer, belong to their respective owners and appear for identification only. Their use does not imply endorsement.",
+          "“Battle Kards”, “Idolrun” and the related logos are trademarks of Idolrun Entertainment, Inc. All other names, logos and brands, including the social media brands shown in the footer, belong to their respective owners and appear for identification only. Their use does not imply endorsement.",
         ],
       },
       {
@@ -241,41 +243,48 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
   },
 
   about: {
-    title: "About Us",
+    title: "Creating worlds that players remember",
+    metaTitle: "About Us",
     undated: true,
-    contactIntro: "Want to get in touch? Email us at",
+    contactIntro: "For press, partnerships or general enquiries:",
     description:
-      "Idolrun Entertainment is a small team building Battle Kards, a turn-based fantasy card game inspired by Asian mythologies.",
+      "Idolrun Entertainment is an independent game studio making games with deep lore, tactical choices that matter and the joy of discovery.",
     intro:
-      "Idolrun Entertainment, Inc. is a small independent team building Battle Kards, a turn-based MMO card game where players battle for glory. Battle Kards is in development with Coast 2 Coast Games and is coming soon.",
+      "Idolrun Entertainment is an independent game studio. Our mission is to make games people return to long after the first session ends: games built on worlds with deep lore, tactical choices that matter, and the joy of discovery.",
     sections: [
       {
-        heading: "Our story",
+        heading: "Who we are",
         paragraphs: [
-          "Battle Kards began as one idea and was rebuilt from scratch when our first approach hit a dead end. The new version takes its inspiration from the pace of Quake 3 capture-the-flag, the turn-by-turn tension of Pokémon battles and the dark scale of Dante’s Inferno, set in a world drawn from ancient myths and legends of Asia.",
+          "We are a small team of designers, artists and engineers. Every system, Kard and Captain in our games is shaped by people who play games as much as they make them.",
         ],
       },
       {
-        heading: "What is Battle Kards",
-        bullets: [
-          "Deck building: choose a deck of 9 from a pool of 25 cards across Attack, Defence, Buff, Debuff and Special types.",
-          "Captains: lead your deck with one of 27 captains, each with their own strengths and abilities.",
-          "Nine realms: collect Resonance to capture shrines and strongholds on the realm map.",
-          "Guild warfare: guilds fight three-way PvP battles for control of strongholds.",
-          "Progression: four currencies (Coins, Crystals, Resonance and XP), ranks and an in-game store.",
+        heading: "Ninewake",
+        paragraphs: [
+          "Ninewake: The Lost Captains is a mythic strategy card adventure set in a world drawn from the ancient legends of Asia. Players move through realms broken by forgotten wars, challenge the Guardians and Remnants who hold them, and search for the legendary Captains who disappeared from them.",
+          "When players are ready to face each other, Battle Kards opens the arena for head-to-head PvP.",
+          "Ninewake is being developed in partnership with Coast 2 Coast Games.",
         ],
       },
       {
-        heading: "Where we are today",
+        heading: "How we make games",
         paragraphs: [
-          "We are fixing bugs and polishing gameplay details ahead of launch, which we are planning for the coming months. Details above reflect our current design and may change before release.",
-          "We share progress openly on our Updates page, with news, screenshots and answers to common questions. You can also follow us on X, Instagram and TikTok.",
+          "We are gamers first. Before we are developers, we are players. Our team spends its nights in strategy games, card battlers, RPGs, shooters and everything in between. Every genre we play teaches us something, and those lessons shape the games we build.",
+          "We follow the fun. Our first version of the game reached a dead end, so we scrapped it and rebuilt from the ground up. That set the standard for everything since: if it isn’t fun to play, it doesn’t ship.",
+          "We sweat the details. Every Kard, Captain and realm is played, tested and tuned until it feels right. Balance, pacing and the small moments between battles matter just as much as the big ones.",
+          "We tell you everything. No hidden roadmaps and no surprises. We share what we’re building, what’s changing and why, with regular news, screenshots and straight answers to player questions. If we make a call that affects you, you’ll hear it from us first.",
         ],
       },
       {
-        heading: "For players everywhere",
+        heading: "A global community",
         paragraphs: [
-          "The site is available in English, Japanese, Indonesian, Korean and Simplified Chinese, and we plan to keep growing our community across regions.",
+          "We make games for players everywhere. Our site is already available in English, Japanese, Korean, Indonesian and Simplified Chinese, and we’re growing our community region by region.",
+        ],
+      },
+      {
+        heading: "Follow the journey",
+        paragraphs: [
+          "Ninewake is in final development as we polish gameplay and prepare for launch. Visit our Updates page for the latest news, and follow us on X, Instagram and TikTok.",
         ],
       },
     ],

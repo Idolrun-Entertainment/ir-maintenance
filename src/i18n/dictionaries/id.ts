@@ -29,8 +29,7 @@ export const id: Dictionary = {
     legal: "Hukum",
     cookies: "Kebijakan Cookie",
     copyright:
-      "©2026 Idolrun Entertainment, Inc. Semua merek dagang yang disebutkan di sini adalah milik pemiliknya masing-masing",
-    paymentPartners: "Mitra pembayaran kami",
+      "©2026 Idolrun Entertainment, Inc.\nSemua merek dagang yang disebutkan di sini adalah milik pemiliknya masing-masing",
   },
   home: {
     ourGames: "GAME KAMI",

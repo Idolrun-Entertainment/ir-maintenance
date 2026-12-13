@@ -5,15 +5,6 @@ import { Separator } from "@/components/ui/separator"
 import { DEFAULT_LOCALE, localePath, type Locale } from "@/i18n/config"
 import { getDictionary } from "@/i18n/dictionary"
 
-const paymentPartners = [
-  { src: "/images/mercury.webp", alt: "Mercury", width: 238, height: 48, className: "h-5 w-auto" },
-  { src: "/images/stripe.webp", alt: "Stripe", width: 148, height: 48, className: "h-7 w-auto" },
-  { src: "/images/apple-pay.webp", alt: "Apple Pay", width: 228, height: 240, className: "h-10 w-auto" },
-  { src: "/images/g-pay.webp", alt: "Google Pay", width: 66, height: 72, className: "h-6 w-auto" },
-  { src: "/images/master-card.webp", alt: "Mastercard", width: 80, height: 80, className: "h-7 w-auto" },
-  { src: "/images/visa-card.webp", alt: "Visa", width: 74, height: 72, className: "h-5 w-auto" },
-] as const
-
 const footerLinkClass =
   "transition-colors duration-150 hover:text-white/80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
 
@@ -79,7 +70,7 @@ export function SiteFooter({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
               className="h-[4.5rem] w-auto shrink-0"
             />
             <div>
-              <p className="text-xs leading-5 xl:whitespace-nowrap">
+              <p className="text-xs leading-5 whitespace-pre-line">
                 {footer.copyright}
               </p>
               <div className="mt-2.5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
@@ -87,7 +78,7 @@ export function SiteFooter({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
                   <Link
                     key={path}
                     href={localePath(locale, path)}
-                    className={footerLinkClass}
+                    className={`${footerLinkClass} font-semibold`}
                   >
                     {label}
                   </Link>
@@ -97,21 +88,7 @@ export function SiteFooter({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
           </div>
 
           <div className="shrink-0">
-            <p className="text-sm">{footer.paymentPartners}</p>
-            <div className="mt-2.5 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <ul className="flex flex-wrap items-center gap-3">
-                {paymentPartners.map((partner) => (
-                  <li key={partner.alt}>
-                    <Image
-                      src={partner.src}
-                      alt={partner.alt}
-                      width={partner.width}
-                      height={partner.height}
-                      className={partner.className}
-                    />
-                  </li>
-                ))}
-              </ul>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               <ul className="flex items-center gap-3">
                 {socialLinks.map((social) => {
                   const icon = (

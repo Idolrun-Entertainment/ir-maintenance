@@ -38,7 +38,7 @@ export function LegalPage({ locale, slug }: { locale: Locale; slug: LegalSlug })
               {doc.undated ? null : (
                 <p className="home-panel__meta">Last updated {LEGAL_UPDATED}</p>
               )}
-              <div className="home-panel__body">
+              <div className="home-panel__body home-panel__body--legal">
                 <p>{doc.intro}</p>
                 {doc.sections.map((section) => (
                   <section key={section.heading}>
@@ -73,7 +73,7 @@ export function LegalPage({ locale, slug }: { locale: Locale; slug: LegalSlug })
 export function legalMetadata(locale: Locale, slug: LegalSlug): Metadata {
   const doc = legalDocs[slug]
   const path = `/${slug}`
-  const title = `${doc.title} - Idolrun Entertainment`
+  const title = `${doc.metaTitle ?? doc.title} - Idolrun Entertainment`
 
   return {
     title,

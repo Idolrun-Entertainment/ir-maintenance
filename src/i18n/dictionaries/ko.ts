@@ -29,8 +29,7 @@ export const ko: Dictionary = {
     legal: "법적 고지",
     cookies: "쿠키 정책",
     copyright:
-      "©2026 Idolrun Entertainment, Inc. 여기에 언급된 모든 상표는 각 소유자의 자산입니다",
-    paymentPartners: "결제 파트너",
+      "©2026 Idolrun Entertainment, Inc.\n여기에 언급된 모든 상표는 각 소유자의 자산입니다",
   },
   home: {
     ourGames: "우리의 게임",

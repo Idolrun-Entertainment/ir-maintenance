@@ -29,8 +29,7 @@ export const en = {
     legal: "Legal",
     cookies: "Cookie Policy",
     copyright:
-      "©2026 Idolrun Entertainment, Inc. All trademarks referenced herein are the properties of respective owner",
-    paymentPartners: "Our payment partners",
+      "©2026 Idolrun Entertainment, Inc.\nAll trademarks referenced herein are the properties of respective owner",
   },
   home: {
     ourGames: "OUR GAMES",

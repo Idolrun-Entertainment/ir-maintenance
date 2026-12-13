@@ -161,6 +161,7 @@
 
 .home-panel__article {
   isolation: isolate;
+  border: 0;
 }
 
 .home-panel__content {
@@ -237,6 +238,11 @@
   font-size: 1.125rem;
 }
 
+.home-panel__body--legal h2 {
+  margin-top: 1.5rem;
+  font-size: 1.625rem;
+}
+
 .home-panel__body h3 {
   font-size: 1.05rem;
 }
@@ -294,9 +300,9 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.45rem 1.05rem;
-  border: 1px solid var(--border-sky);
+  border: 1px solid rgb(255 255 255 / 0.25);
   border-radius: 3px;
-  background-color: rgb(8 48 96 / 0.42);
+  background-color: #0a0a0a;
   color: #fff;
   font-size: 0.78rem;
   font-weight: 700;
@@ -313,7 +319,7 @@
 }
 
 .home-comments__toggle:hover {
-  background-color: rgb(80 169 255 / 0.32);
+  background-color: #1f1f1f;
 }
 
 .home-comments__toggle:focus-visible {

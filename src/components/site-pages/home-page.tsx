@@ -15,31 +15,33 @@ export async function HomePage({ locale }: { locale: Locale }) {
   const news = await loadRecentNews(locale)
 
   return (
-    <div className="relative min-h-svh bg-black text-white">
-      <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-[34rem] overflow-hidden"
-        aria-hidden
-      >
-        <Image
-          src="/images/black-blue-background.webp"
-          alt=""
-          width={3024}
-          height={3102}
-          sizes="100vw"
-          className="absolute bottom-0 left-0 h-auto w-full max-w-none translate-y-[max(0px,calc(42%-22rem))]"
-        />
-      </div>
-
-      <div className="relative z-10 flex min-h-svh flex-col">
-        {locale === DEFAULT_LOCALE ? <ForgetCachedHomeRedirect /> : null}
-        <SiteHeader locale={locale} path="/" />
-        <main className="flex-1 px-3 pb-16 sm:px-5">
+    <div className="flex min-h-svh flex-col bg-black text-white">
+      {locale === DEFAULT_LOCALE ? <ForgetCachedHomeRedirect /> : null}
+      <SiteHeader locale={locale} path="/" />
+      <main>
+        <div className="px-3 sm:px-5">
           <GameHero locale={locale} />
-          <div className="mx-auto w-full max-w-7xl">
+        </div>
+        <div className="relative bg-[#020611] px-3 pt-4 pb-10 sm:px-5">
+          <div
+            className="pointer-events-none absolute inset-x-0 top-0 bottom-[12.5rem] [mask-image:linear-gradient(to_bottom,black_85%,transparent)]"
+            aria-hidden
+          >
+            <Image
+              src="/images/black-bg-image.webp"
+              alt=""
+              fill
+              sizes="100vw"
+              className="object-cover object-top"
+            />
+          </div>
+          <div className="relative mx-auto w-full max-w-7xl">
             <GameCard locale={locale} />
             <RecentNews state={news} locale={locale} />
           </div>
-        </main>
+        </div>
+      </main>
+      <div className="flex-1 bg-[#020611]">
         <SiteFooter locale={locale} />
       </div>
     </div>

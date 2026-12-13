@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored agent skill scripts (CommonJS, not app code)
+    ".cursor/**",
     // Tiptap CLI-installed source (third-party patterns)
     "src/components/tiptap-*/**",
     "src/hooks/use-tiptap-editor.ts",

@@ -29,8 +29,7 @@ export const zhCN: Dictionary = {
     legal: "法律声明",
     cookies: "Cookie 政策",
     copyright:
-      "©2026 Idolrun Entertainment, Inc. 本文提及的所有商标均为其各自所有者的财产",
-    paymentPartners: "支付合作伙伴",
+      "©2026 Idolrun Entertainment, Inc.\n本文提及的所有商标均为其各自所有者的财产",
   },
   home: {
     ourGames: "我们的游戏",
