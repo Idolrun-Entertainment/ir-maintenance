@@ -152,6 +152,11 @@
   background-color: rgb(8 10 14 / 0.92);
 }
 
+.home-panel--borderless {
+  border: 0;
+  background-color: rgb(0 0 0 / 0.92);
+}
+
 .home-panel__texture {
   pointer-events: none;
   object-fit: cover;
@@ -247,6 +252,14 @@
   font-size: 1.05rem;
 }
 
+.home-panel__article--compact .home-panel__title {
+  font-size: 1.5rem;
+}
+
+.home-panel__article--compact .home-panel__body--legal h2 {
+  font-size: 1.3rem;
+}
+
 .home-panel__body ul,
 .home-panel__body ol {
   margin: 0 0 0.7rem;
@@ -277,7 +290,6 @@
 .home-comments {
   margin-top: 1.4rem;
   padding-top: 1.1rem;
-  border-top: 1px solid rgb(110 222 254 / 0.22);
 }
 
 .home-comments__heading {
@@ -384,6 +396,35 @@
 .home-comments__input[aria-invalid="true"],
 .home-comments__textarea[aria-invalid="true"] {
   border-color: #ff8f8f;
+}
+
+.home-panel__article--contact .home-comments__input,
+.home-panel__article--contact .home-comments__textarea,
+.home-panel__article--contact .home-comments__submit {
+  border-color: #000;
+}
+
+.home-panel__article--contact .home-comments__input,
+.home-panel__article--contact .home-comments__textarea {
+  background-color: rgb(0 0 0 / 0.6);
+}
+
+.home-panel__article--contact .home-comments__submit {
+  background-color: rgb(0 0 0 / 0.7);
+}
+
+.home-panel__article--contact .home-comments__submit:hover:not(:disabled) {
+  background-color: rgb(0 0 0 / 0.9);
+}
+
+.home-panel__article--contact .home-comments__input[aria-invalid="true"],
+.home-panel__article--contact .home-comments__textarea[aria-invalid="true"] {
+  border-color: #ff8f8f;
+}
+
+.home-panel__article--contact .home-comments__input:focus-visible,
+.home-panel__article--contact .home-comments__textarea:focus-visible {
+  border-color: var(--border-sky);
 }
 
 .home-comments__counter {
@@ -514,17 +555,16 @@
   margin: 0 0 0.75rem;
   padding: 0;
   break-inside: avoid;
-  border: 1px solid rgb(110 222 254 / 0.35);
+  border: 0;
   border-radius: 6px;
-  background-color: rgb(5 12 22 / 0.65);
+  background-color: rgb(0 0 0 / 0.65);
   cursor: pointer;
   overflow: hidden;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: box-shadow 0.15s ease;
 }
 
 .home-shot:hover {
-  border-color: var(--border-sky);
-  box-shadow: 0 0 0.75rem rgb(110 222 254 / 0.22);
+  box-shadow: 0 0 0.75rem rgb(0 0 0 / 0.8);
 }
 
 .home-shot:focus-visible {
@@ -548,7 +588,7 @@
 
 .home-faq__item {
   border-radius: 3px;
-  background-color: rgb(5 12 22 / 0.55);
+  background-color: rgb(0 0 0 / 0.55);
   overflow: hidden;
 }
 
@@ -571,7 +611,7 @@
 }
 
 .home-faq__trigger:hover {
-  background-color: rgb(80 169 255 / 0.12);
+  background-color: rgb(0 0 0 / 0.5);
 }
 
 .home-faq__trigger:focus-visible {
@@ -607,6 +647,10 @@
 
   .home-panel__title {
     font-size: 1.45rem;
+  }
+
+  .home-panel__article--compact .home-panel__title {
+    font-size: 1.3rem;
   }
 }
 

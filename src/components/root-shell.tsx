@@ -35,6 +35,7 @@ export function RootShell({
         fontCondensed.variable,
         "font-sans",
         inter.variable,
+        "bg-black",
       )}
     >
       <body>

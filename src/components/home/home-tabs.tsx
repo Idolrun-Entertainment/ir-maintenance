@@ -189,7 +189,7 @@ function ScreenshotsPanel({
 
   if (screenshots.length === 0) {
     return (
-      <div className="home-panel">
+      <div className="home-panel home-panel--borderless">
         <p className="home-panel__empty">{labels.emptyScreenshots}</p>
       </div>
     )
@@ -197,7 +197,7 @@ function ScreenshotsPanel({
 
   return (
     <>
-      <div className="home-panel">
+      <div className="home-panel home-panel--borderless">
         <div className="home-panel__content">
           <div className="home-shots">
             {screenshots.map((asset) => (
@@ -263,14 +263,14 @@ function FaqPanel({
 
   if (faqs.length === 0) {
     return (
-      <div className="home-panel">
+      <div className="home-panel home-panel--borderless">
         <p className="home-panel__empty">{labels.emptyFaq}</p>
       </div>
     )
   }
 
   return (
-    <div className="home-panel">
+    <div className="home-panel home-panel--borderless">
       <div className="home-panel__content">
         <div className="home-faq">
           {faqs.map((faq) => {

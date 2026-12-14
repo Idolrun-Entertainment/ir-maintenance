@@ -34,8 +34,7 @@ export const zhCN: Dictionary = {
   home: {
     ourGames: "我们的游戏",
     heroAlt: "三个身披盔甲的人物站在黑色背景前",
-    tagline: "一款玩家为荣耀而战的回合制 MMO 卡牌游戏",
-    comingSoonButton: "即将推出",
+    tagline: "我们的新游戏即将发布。请在“更新”栏目中关注游戏的最新动态",
     recentNews: "最新消息",
     newsUnavailable: "目前无法获取新闻。",
     newsEmpty: "暂无新闻，请稍后再来查看。",
