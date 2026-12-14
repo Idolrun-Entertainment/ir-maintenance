@@ -28,7 +28,10 @@ export function ContactPage({ locale }: { locale: Locale }) {
       <SiteHeader current="none" locale={locale} path="/contact" />
       <main className="flex-1 px-3 pb-16 sm:px-5">
         <div className="mx-auto mt-4 w-full max-w-7xl">
-          <article lang={locale} className="home-panel home-panel__article">
+          <article
+            lang={locale}
+            className="home-panel home-panel__article home-panel__article--compact home-panel__article--contact"
+          >
             <Image
               src={blogBackground.src}
               alt=""

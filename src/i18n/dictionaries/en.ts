@@ -34,8 +34,7 @@ export const en = {
   home: {
     ourGames: "OUR GAMES",
     heroAlt: "Three armored figures standing against a black background",
-    tagline: "A turn based MMO card game where players battle for glory",
-    comingSoonButton: "COMING SOON",
+    tagline: "Our new game will be releasing soon. Keep up to date with the game in our updates section.",
     recentNews: "RECENT NEWS",
     newsUnavailable: "News is unavailable right now.",
     newsEmpty: "No news yet. Check back soon.",

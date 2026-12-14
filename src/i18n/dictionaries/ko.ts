@@ -34,8 +34,7 @@ export const ko: Dictionary = {
   home: {
     ourGames: "우리의 게임",
     heroAlt: "검은 배경 앞에 서 있는 갑옷을 입은 세 인물",
-    tagline: "영광을 위해 싸우는 턴제 MMO 카드 게임",
-    comingSoonButton: "출시 예정",
+    tagline: "저희의 새 게임이 곧 출시됩니다. 업데이트 섹션에서 게임 소식을 확인하세요",
     recentNews: "최신 뉴스",
     newsUnavailable: "지금은 뉴스를 불러올 수 없습니다.",
     newsEmpty: "아직 뉴스가 없습니다. 나중에 다시 확인해 주세요.",

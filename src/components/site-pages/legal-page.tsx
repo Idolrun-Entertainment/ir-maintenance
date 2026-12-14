@@ -24,7 +24,10 @@ export function LegalPage({ locale, slug }: { locale: Locale; slug: LegalSlug })
       <SiteHeader current="none" locale={locale} path={`/${slug}`} />
       <main className="flex-1 px-3 pb-16 sm:px-5">
         <div className="mx-auto mt-4 w-full max-w-7xl">
-          <article lang={DEFAULT_LOCALE} className="home-panel home-panel__article">
+          <article
+            lang={DEFAULT_LOCALE}
+            className="home-panel home-panel__article home-panel__article--compact"
+          >
             <Image
               src={blogBackground.src}
               alt=""

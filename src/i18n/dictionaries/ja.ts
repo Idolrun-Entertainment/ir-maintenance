@@ -34,8 +34,7 @@ export const ja: Dictionary = {
   home: {
     ourGames: "ゲーム",
     heroAlt: "黒い背景の前に立つ3体の鎧をまとった人物",
-    tagline: "栄光をかけて戦うターン制MMOカードゲーム",
-    comingSoonButton: "近日公開",
+    tagline: "新作ゲームがまもなく登場します。ゲームの最新情報はアップデートセクションでご確認ください",
     recentNews: "最新ニュース",
     newsUnavailable: "現在ニュースを表示できません。",
     newsEmpty: "ニュースはまだありません。しばらくしてからご確認ください。",

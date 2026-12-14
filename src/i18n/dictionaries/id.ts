@@ -34,8 +34,7 @@ export const id: Dictionary = {
   home: {
     ourGames: "GAME KAMI",
     heroAlt: "Tiga sosok berbaju zirah berdiri di depan latar belakang hitam",
-    tagline: "Game kartu MMO berbasis giliran di mana pemain bertarung demi kejayaan",
-    comingSoonButton: "SEGERA HADIR",
+    tagline: "Game baru kami akan segera dirilis. Ikuti perkembangan game ini di bagian pembaruan kami",
     recentNews: "BERITA TERBARU",
     newsUnavailable: "Berita tidak tersedia saat ini.",
     newsEmpty: "Belum ada berita. Silakan cek kembali nanti.",
