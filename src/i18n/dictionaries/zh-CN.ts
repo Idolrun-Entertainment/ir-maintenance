@@ -2,12 +2,12 @@ import type { Dictionary } from "./en"
 
 export const zhCN: Dictionary = {
   meta: {
-    homeTitle: "Idolrun Entertainment - Battle Kards",
+    homeTitle: "Idolrun Entertainment - Ninewake",
     homeDescription:
-      "Idolrun Entertainment 出品的《Battle Kards》是一款回合制 MMO 卡牌游戏，玩家为荣耀而战。",
+      "Idolrun Entertainment 出品的《Ninewake》是一款回合制 MMO 卡牌游戏，玩家为荣耀而战。",
     updatesTitle: "更新 - Idolrun Entertainment",
     updatesDescription:
-      "Idolrun Entertainment《Battle Kards》的最新更新、游戏截图和常见问题。",
+      "Idolrun Entertainment《Ninewake》的最新更新、游戏截图和常见问题。",
   },
   nav: {
     primary: "主导航",
@@ -93,7 +93,7 @@ export const zhCN: Dictionary = {
     messageTooLong: "留言不能超过 {max} 个字符",
     preferEmail: "更喜欢邮件？请发送至 {email}。关于我们如何处理您的信息，请参阅{privacy}。",
     metaTitle: "联系我们 - Idolrun Entertainment",
-    metaDescription: "向 Idolrun Entertainment 的 Battle Kards 团队发送问题或留言。",
+    metaDescription: "向 Idolrun Entertainment 的 Ninewake 团队发送问题或留言。",
   },
   fallback: {
     notTranslated: "这篇文章暂时没有{language}版本，现显示英文原文。",

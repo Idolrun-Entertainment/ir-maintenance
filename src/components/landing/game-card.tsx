@@ -11,7 +11,7 @@ export function GameCard({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
       <div className="bg-black py-6">
         <Image
           src="/images/ninewalk-logo.webp"
-          alt="Ninewalk"
+          alt="Ninewake"
           width={916}
           height={360}
           sizes="26rem"

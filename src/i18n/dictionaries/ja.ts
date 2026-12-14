@@ -2,12 +2,12 @@ import type { Dictionary } from "./en"
 
 export const ja: Dictionary = {
   meta: {
-    homeTitle: "Idolrun Entertainment - Battle Kards",
+    homeTitle: "Idolrun Entertainment - Ninewake",
     homeDescription:
-      "Idolrun Entertainmentが贈る『Battle Kards』は、栄光をかけて戦うターン制MMOカードゲームです。",
+      "Idolrun Entertainmentが贈る『Ninewake』は、栄光をかけて戦うターン制MMOカードゲームです。",
     updatesTitle: "アップデート - Idolrun Entertainment",
     updatesDescription:
-      "Idolrun Entertainmentの『Battle Kards』の最新アップデート、スクリーンショット、FAQ。",
+      "Idolrun Entertainmentの『Ninewake』の最新アップデート、スクリーンショット、FAQ。",
   },
   nav: {
     primary: "メインナビゲーション",
@@ -93,7 +93,7 @@ export const ja: Dictionary = {
     messageTooLong: "メッセージは{max}文字以内で入力してください",
     preferEmail: "メールをご希望の場合は {email} までご連絡ください。お客様の情報の取り扱いについては、{privacy}をご覧ください。",
     metaTitle: "お問い合わせ - Idolrun Entertainment",
-    metaDescription: "Idolrun EntertainmentのBattle Kardsチームへ、ご質問やメッセージをお送りください。",
+    metaDescription: "Idolrun EntertainmentのNinewakeチームへ、ご質問やメッセージをお送りください。",
   },
   fallback: {
     notTranslated:

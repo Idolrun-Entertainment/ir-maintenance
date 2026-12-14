@@ -21,9 +21,9 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
   privacy: {
     title: "Privacy Policy",
     description:
-      "How Idolrun Entertainment collects, uses and protects personal information on the Battle Kards website.",
+      "How Idolrun Entertainment collects, uses and protects personal information on the Ninewake website.",
     intro:
-      "This policy explains what personal information Idolrun Entertainment, Inc. (“Idolrun”, “we”, “us”) collects when you visit the Battle Kards website, how we use it, and the choices you have. Battle Kards is still in development, so this policy covers the website and its updates blog only. A game-specific policy will be published before the game launches.",
+      "This policy explains what personal information Idolrun Entertainment, Inc. (“Idolrun”, “we”, “us”) collects when you visit the Ninewake website, how we use it, and the choices you have. Ninewake is still in development, so this policy covers the website and its updates blog only. A game-specific policy will be published before the game launches.",
     sections: [
       {
         heading: "Information we collect",
@@ -85,7 +85,7 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
       {
         heading: "Changes to this policy",
         paragraphs: [
-          "We may update this policy as Battle Kards develops, for example when accounts or purchases are introduced. The date at the top shows the latest version.",
+          "We may update this policy as Ninewake develops, for example when accounts or purchases are introduced. The date at the top shows the latest version.",
         ],
       },
     ],
@@ -94,14 +94,14 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
   terms: {
     title: "Terms of Use",
     description:
-      "The rules for using the Battle Kards website and its updates, comments and content.",
+      "The rules for using the Ninewake website and its updates, comments and content.",
     intro:
-      "These terms govern your use of the Battle Kards website operated by Idolrun Entertainment, Inc. (“Idolrun”, “we”, “us”). By using the site you agree to them. If you do not agree, please do not use the site.",
+      "These terms govern your use of the Ninewake website operated by Idolrun Entertainment, Inc. (“Idolrun”, “we”, “us”). By using the site you agree to them. If you do not agree, please do not use the site.",
     sections: [
       {
         heading: "The site and the game",
         paragraphs: [
-          "Battle Kards is a turn-based card game in development with Coast 2 Coast Games. The site shares news, updates and information about it. Features, names, release timing and plans described here may change and are not a promise of any specific feature or date. Separate terms will apply to the game itself, including accounts and purchases, when it launches.",
+          "Ninewake is a turn-based card game in development with Coast 2 Coast Games. The site shares news, updates and information about it. Features, names, release timing and plans described here may change and are not a promise of any specific feature or date. Separate terms will apply to the game itself, including accounts and purchases, when it launches.",
         ],
       },
       {
@@ -158,20 +158,20 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
   legal: {
     title: "Legal Notice",
     description:
-      "Operator, trademark, copyright and disclaimer information for the Battle Kards website.",
+      "Operator, trademark, copyright and disclaimer information for the Ninewake website.",
     intro:
-      "This notice identifies who runs the Battle Kards website and sets out the ownership of its content.",
+      "This notice identifies who runs the Ninewake website and sets out the ownership of its content.",
     sections: [
       {
         heading: "Operator",
         paragraphs: [
-          "This website is operated by Idolrun Entertainment, Inc. Battle Kards is developed together with Coast 2 Coast Games.",
+          "This website is operated by Idolrun Entertainment, Inc. Ninewake is developed together with Coast 2 Coast Games.",
         ],
       },
       {
         heading: "Trademarks",
         paragraphs: [
-          "“Battle Kards”, “Idolrun” and the related logos are trademarks of Idolrun Entertainment, Inc. All other names, logos and brands, including the social media brands shown in the footer, belong to their respective owners and appear for identification only. Their use does not imply endorsement.",
+          "“Ninewake”, “Idolrun” and the related logos are trademarks of Idolrun Entertainment, Inc. All other names, logos and brands, including the social media brands shown in the footer, belong to their respective owners and appear for identification only. Their use does not imply endorsement.",
         ],
       },
       {
@@ -183,7 +183,7 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
       {
         heading: "Community and fan content",
         paragraphs: [
-          "Screenshots and artwork from Battle Kards may be shared on social media and in non-commercial fan content with credit to Battle Kards. Commercial use of our materials needs our written permission.",
+          "Screenshots and artwork from Ninewake may be shared on social media and in non-commercial fan content with credit to Ninewake. Commercial use of our materials needs our written permission.",
         ],
       },
       {
@@ -204,7 +204,7 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
   cookies: {
     title: "Cookie Policy",
     description:
-      "Which cookies the Battle Kards website uses and how you can control them.",
+      "Which cookies the Ninewake website uses and how you can control them.",
     intro:
       "Cookies are small text files a website stores in your browser. We keep their use to a minimum: the site sets no advertising, analytics or cross-site tracking cookies.",
     sections: [
@@ -262,7 +262,7 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
         heading: "Ninewake",
         paragraphs: [
           "Ninewake: The Lost Captains is a mythic strategy card adventure set in a world drawn from the ancient legends of Asia. Players move through realms broken by forgotten wars, challenge the Guardians and Remnants who hold them, and search for the legendary Captains who disappeared from them.",
-          "When players are ready to face each other, Battle Kards opens the arena for head-to-head PvP.",
+          "When players are ready to face each other, Ninewake opens the arena for head-to-head PvP.",
           "Ninewake is being developed in partnership with Coast 2 Coast Games.",
         ],
       },
@@ -295,14 +295,14 @@ export const legalDocs: Record<LegalSlug, LegalDoc> = {
     undated: true,
     contactIntro: "Still need help? Email us at",
     description:
-      "How to get help, report a problem or reach the Battle Kards team at Idolrun Entertainment.",
+      "How to get help, report a problem or reach the Ninewake team at Idolrun Entertainment.",
     intro:
       "We are a small team, and we read every message. Here is where to find answers and how to reach us.",
     sections: [
       {
         heading: "Quick answers",
         bullets: [
-          "Game news and release status: Battle Kards is not out yet. Follow the Updates page for the latest news.",
+          "Game news and release status: Ninewake is not out yet. Follow the Updates page for the latest news.",
           "Common questions: the FAQ on the Updates page answers the most frequent ones.",
           "Purchases: in-game sales have not started, so there is nothing to buy or refund yet.",
         ],

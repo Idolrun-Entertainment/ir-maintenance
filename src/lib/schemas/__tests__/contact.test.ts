@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest"
 
 import { contactSchema } from "../contact"
 
-const message = "Hello, I have a question about Battle Kards."
+const message = "Hello, I have a question about Ninewake."
 
 function parse(email: string, text = message) {
   return contactSchema.safeParse({ email, message: text })
