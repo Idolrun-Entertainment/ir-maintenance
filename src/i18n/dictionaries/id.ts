@@ -2,12 +2,12 @@ import type { Dictionary } from "./en"
 
 export const id: Dictionary = {
   meta: {
-    homeTitle: "Idolrun Entertainment - Battle Kards",
+    homeTitle: "Idolrun Entertainment - Ninewake",
     homeDescription:
-      "Idolrun Entertainment menghadirkan Battle Kards, game kartu MMO berbasis giliran di mana pemain bertarung demi kejayaan.",
+      "Idolrun Entertainment menghadirkan Ninewake, game kartu MMO berbasis giliran di mana pemain bertarung demi kejayaan.",
     updatesTitle: "Pembaruan - Idolrun Entertainment",
     updatesDescription:
-      "Pembaruan terbaru, tangkapan layar, dan FAQ Battle Kards dari Idolrun Entertainment.",
+      "Pembaruan terbaru, tangkapan layar, dan FAQ Ninewake dari Idolrun Entertainment.",
   },
   nav: {
     primary: "Navigasi utama",
@@ -93,7 +93,7 @@ export const id: Dictionary = {
     messageTooLong: "Pesan maksimal {max} karakter",
     preferEmail: "Lebih suka email? Tulis ke {email}. Untuk mengetahui cara kami menangani data Anda, lihat {privacy}.",
     metaTitle: "Hubungi Kami - Idolrun Entertainment",
-    metaDescription: "Kirim pertanyaan atau pesan kepada tim Battle Kards di Idolrun Entertainment.",
+    metaDescription: "Kirim pertanyaan atau pesan kepada tim Ninewake di Idolrun Entertainment.",
   },
   fallback: {
     notTranslated:

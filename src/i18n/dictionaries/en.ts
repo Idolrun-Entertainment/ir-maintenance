@@ -2,12 +2,12 @@
 // braces ({count}, {language}) are filled by `format()` in ../dictionary.ts.
 export const en = {
   meta: {
-    homeTitle: "Idolrun Entertainment - Battle Kards",
+    homeTitle: "Idolrun Entertainment",
     homeDescription:
-      "Idolrun Entertainment builds Battle Kards, a turn based MMO card game where players battle for glory.",
+      "Idolrun Entertainment builds Ninewake, a turn based MMO card game where players battle for glory.",
     updatesTitle: "Updates - Idolrun Entertainment",
     updatesDescription:
-      "Latest updates, screenshots and FAQ for Battle Kards from Idolrun Entertainment.",
+      "Latest updates, screenshots and FAQ for Ninewake from Idolrun Entertainment.",
   },
   nav: {
     primary: "Primary",
@@ -93,7 +93,7 @@ export const en = {
     messageTooLong: "Message must be {max} characters or fewer",
     preferEmail: "Prefer email? Write to {email}. For how we handle your details, see our {privacy}.",
     metaTitle: "Contact Us - Idolrun Entertainment",
-    metaDescription: "Send a question or message to the Battle Kards team at Idolrun Entertainment.",
+    metaDescription: "Send a question or message to the Ninewake team at Idolrun Entertainment.",
   },
   fallback: {
     notTranslated:

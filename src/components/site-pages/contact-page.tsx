@@ -11,6 +11,8 @@ import { getDictionary } from "@/i18n/dictionary"
 import { homePanelAssets } from "@/lib/home-assets"
 import { buildAlternates, buildOpenGraph } from "@/lib/seo"
 
+const CONTACT_PHONE = "+1 (413) 404-1661"
+
 // Fills the `{email}` / `{privacy}` placeholders with links.
 function withLinks(template: string, links: Record<string, ReactNode>) {
   return template
@@ -55,6 +57,13 @@ export function ContactPage({ locale }: { locale: Locale }) {
                     ),
                   })}
                 </p>
+                <address className="mt-4 not-italic">
+                  Evergreen Drive
+                  <br />
+                  Bellingham, MA 02019 USA
+                  <br />
+                  <a href={`tel:${CONTACT_PHONE.replace(/[^\d+]/g, "")}`}>{CONTACT_PHONE}</a>
+                </address>
               </div>
             </div>
           </article>
