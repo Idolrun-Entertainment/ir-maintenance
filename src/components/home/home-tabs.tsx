@@ -90,7 +90,7 @@ function UpdatesPanel({
 
   if (blogs.length === 0) {
     return (
-      <div className="home-panel">
+      <div className="home-panel home-panel--borderless">
         <p className="home-panel__empty">{labels.updates.emptyUpdates}</p>
       </div>
     )

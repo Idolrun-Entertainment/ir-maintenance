@@ -24,7 +24,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
         </div>
         <div className="relative bg-[#020611] px-3 pt-4 pb-10 sm:px-5">
           <div
-            className="pointer-events-none absolute inset-x-0 top-0 bottom-[12.5rem] [mask-image:linear-gradient(to_bottom,black_85%,transparent)]"
+            className="pointer-events-none absolute inset-x-0 top-0 bottom-[8rem] [mask-image:linear-gradient(to_bottom,black_85%,transparent)]"
             aria-hidden
           >
             <Image
