@@ -8,12 +8,12 @@ export function GameCard({ locale = DEFAULT_LOCALE }: { locale?: Locale }) {
 
   return (
     <article className="mx-auto mt-4 w-full max-w-[26rem] sm:mx-0">
-      <div className="bg-black py-6">
+      <div className="bg-black">
         <Image
-          src="/images/ninewalk-logo.webp"
+          src="/images/ninewake-logo.webp"
           alt="Ninewake"
-          width={916}
-          height={360}
+          width={1600}
+          height={804}
           sizes="26rem"
           className="block h-auto w-full"
         />
